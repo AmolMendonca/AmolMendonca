@@ -4,7 +4,7 @@ I'm an international student from India studying Computer Science @ University o
 
 You'll probably find me brainstorming startup ideas or listening to music. Always eager to connect with fellow builders and tech enthusiasts :)
 
-Let's chat!
+Let's chat! https://amolmendonca.vercel.app/
 </td></tr></table>  
 
 <br/>  
